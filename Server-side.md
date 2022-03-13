@@ -14,4 +14,6 @@ In mijn geval heb ik ook informatie nodig uit de database. Ik maak een filter fu
 Ook kun je zelf informatie terugsturen naar de database. Dit doe ik met een delete functie via de client-side. In plaats van dat je data vraagt van de data base, stuur je deze op. Met dat stukje informatie wat jij opstuurd met dat knopje, kun je een gebruiker permanent verwijderen uit mijn database. Dat stukje informatie is ook een string. Je zegt dan eigenlijk "iedereen die .. heet moet uit de database". De hele database gaat zichzelf af en verwijdert alles wat overeenkomt met jouw opgestuurde stukje informatie.
 
 Dus hoe ziet het er dan uit in een afbeelding?
-<img width="911" alt="database stucture" src="blok-tech/images.wiki/database.png">
+<img width="911" alt="database" src="https://user-images.githubusercontent.com/94406320/158055610-71deeabd-017c-4bff-81c3-d6b6dcc0dfa6.png">
+
+
