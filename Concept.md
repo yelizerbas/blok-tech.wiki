@@ -1,15 +1,13 @@
 ## Idee generatie
+* Mensen matchen op basis van hun creatieve werken. Zo kunnen ze inspiratie opdoen van elkaars werk, denk aan schilderijen of illustraties.
+* Mensen matchen op basis van hun doelen in de sportschool zodat ze een gymbuddy kunnen vinden waarmee ze goed samen kunnen trainen.
+* Mensen matchen op basis van hun muzieksmaak zodat ze nieuwe liedjes kunnen uitwisselen met elkaar.
+* Mensen matchen op basis van kamers/huisgenoten die ze zoeken zodat ze hun perfecte kamer of huisgenoot kunnen vinden.
+* Mensen matchen op basis van hun favoriete games zodat ze mensen kunnen vinden om samen online games mee te kunnen spelen.
 
 ## Jobstories
--**Wanneer ik** begin aan een creatieve project, **wil ik** ideeën uitwisselen met iemand die de zelfde stijl heeft, **zodat ik** inspiratie op kan doen (zelfde stijl (grafisch ontwerpen, illustratie, kunst etc.))
-
--**Wanneer ik** ga trainen in de sportschool met een partner, **wil ik** trainen met iemand die de zelfde doelen heeft, **zodat ik** beter mijn eigen doelen kan behalen (sportschool)
-
--**Wanneer ik** opzoek ben naar nieuwe muziek, **wil ik** chatten met iemand die de zelfde muzieksmaak heeft, **zodat ik** muziek kan uitwisselen met die gene (muzieksmaak)
-
--**Wanneer ik** uit huis ga, **wil ik** de perfecte kamergenoot vinden, **zodat ik** niet samen woon met iemand die niet bij mijn eisen past (mensen matchen als kamergenoot)
-
--**Wanneer ik** online ga game en mijn vrienden niet kunnen, **wil ik** gamen met een groep mensen die de zelfde games leuk vinden, **zodat ik** altijd samen kan spelen als mijn vrienden niet online zijn (online gamen)
+-**Wanneer ik** **wil ik** **zodat ik** 
+-**Wanneer ik** **wil ik** **zodat ik** 
 
 ## Gekozen concept
 Mijn concept is om mensen te laten matchen op basis van hun doelen in de sportschool zodat ze een gymbuddy kunnen vinden om samen mee te trainen. Ik heb hiervoor gekozen, omdat ik zelf nieuw ben in de sportschool leven en ik het zelf heel fijn zou vinden om een gymbuddy te hebben waarmee ik doelgericht kan trainen :)
