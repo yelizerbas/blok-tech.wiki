@@ -24,18 +24,27 @@ Ik ben wezen googelen en kwam op een artikel van [Fast Company](https://www.fast
 ## Text Editor
 Ik heb sinds het eerste jaar altijd VScode gebruikt. Dit omdat het was aangeraden door de docenten. Ik wist niks over code editors dus had ik het gewoon maar gedownload. Maar het leek mij leuk om alsnog te kijken naar een andere optie, want misschien werkt dat wellicht beter voor mij. Ik heb daarom VScode en atom met elkaar vergeleken. Ik heb atom gekozen, omdat het een erg populaire code editor is, dus daar was ik wel benieuwd naar.
 
-### Atom
-Voordelen:
-
-Nadelen:
-
 ### VScode
 Voordelen:
+De voordelen van VScode is dat je heel makkelijk plugins kunt gebruiken om het coderen een stukje makkelijker te maken voor jezelf. Ook vind ik het erg leuk dat je de kleuren kunt aanpassen. Zo voelt het toch wat meer "van jouw". Ook ondersteunt het heel vaal programmeer talen, wat erg fijn is als je er meerder gebruikt. Ook heeft VScode autocomplete, wat ik zelf ook enorm fijn vind. VScode heeft ook een terminal erbij zitten.
 
 Nadelen:
+Een grote nadeel van VScode is dat de plugins soms niet zo goed zijn. Hierdoor kan het best zoeken zijn naar de plugin die het best werkt voor jouw.
+
+
+### Atom
+Voordelen: Het grootste voordeel van atom is dat het is gemaakt door de makers van Github. Dit betekend dat de support tussen deze twee erg goed is. Dat is erg handig voor projecten die je op GitHub wilt plaatsen. Ook op atom kun je kleurtjes aanpassen. Atom kan ook erg zware development aan.
+
+Nadelen:
+Atom is wat groter om te downloaden, daarom kan het nog wel eens voorkomen dat het vastloopt enz. Een nadeel van atom is dat er helaas geen terminal bij zit, wel kan je dit zelf installeren d.m.v een package.
 
 ### Conclusie
-Ik heb uiteindelijk gekozen voor VScode. Dit vooral omdat ik het al gewend ben. 
+Ik heb uiteindelijk gekozen voor VScode. Dit vooral omdat ik het al gewend ben. Wel zou ik een keer atom willen proberen voor een volgend project waar ik GitHub voor moet gebruiken, dit omdat de support tussen die twee erg goed is.
+
+Bronnen:
+https://medium.com/@p.sunny2831/vs-code-or-atom-f5dcb28fff08
+https://www.capterra.com/p/186634/Visual-Studio-Code/reviews/#:~:text=Cons%3A%20Many%20fragmented%20plugins%20(you,management%20is%20confusing%20and%20fragmented)
+https://firstlawcomic.com/what-are-advantages-of-visual-studio-code/#What_are_advantages_of_Visual_Studio_code
 
 ## Command Line
 
