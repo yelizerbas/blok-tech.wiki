@@ -1,5 +1,3 @@
-# Concept
-
 ## **Jobstories (idee generatie)**
 -**Wanneer ik** begin aan een creatieve project, **wil ik** ideeën uitwisselen met iemand die de zelfde stijl heeft, **zodat ik** inspiratie op kan doen (zelfde stijl (grafisch ontwerpen, illustratie, kunst etc.))
 
