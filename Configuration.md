@@ -53,3 +53,4 @@ https://firstlawcomic.com/what-are-advantages-of-visual-studio-code/#What_are_ad
 ## Linters
 
 ## Deployment
+Tijdens het maken van de opdracht heb ik alleen maar zitten kijken naar mijn opdracht via localhost:3000, maar het moet uiteindelijk ook online komen. Vanuit de lessen hebben wij twee opties gezien die vaak worden gebruikt. Dit zijn Heroku en Digital Ocean. Zelf had ik niet eerder iets deployed, dus heb ik er niet veel kennis over. In de les is gezegd dat Heroku een stuk makkelijker is om te gebruiken. Aangezien ik niet veel tijd meer had om dit onderzoeken heb ik gelijk gekozen voor Heroku. Vooral omdat het makkelijker schijnt te zijn, en omdat ik niet de beste ben is dit erg fijn voor mij. 
