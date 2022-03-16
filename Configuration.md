@@ -22,6 +22,20 @@ Ik ben wezen googelen en kwam op een artikel van [Fast Company](https://www.fast
 ## Version Control
 
 ## Text Editor
+Ik heb sinds het eerste jaar altijd VScode gebruikt. Dit omdat het was aangeraden door de docenten. Ik wist niks over code editors dus had ik het gewoon maar gedownload. Maar het leek mij leuk om alsnog te kijken naar een andere optie, want misschien werkt dat wellicht beter voor mij. Ik heb daarom VScode en atom met elkaar vergeleken. Ik heb atom gekozen, omdat het een erg populaire code editor is, dus daar was ik wel benieuwd naar.
+
+### Atom
+Voordelen:
+
+Nadelen:
+
+### VScode
+Voordelen:
+
+Nadelen:
+
+### Conclusie
+Ik heb uiteindelijk gekozen voor VScode. Dit vooral omdat ik het al gewend ben. 
 
 ## Command Line
 
