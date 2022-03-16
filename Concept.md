@@ -30,5 +30,4 @@ Voor iedereen zijn de doelen in de sportschool anders. Daarom is het voor mijn d
 Ik vind het erg lastig om onderzoek te doen. Ik ken zelf namelijk niet echt een applicatie waarbij je voorkeuren kan filteren en kan opslaan behalve Tinder en [Omegle](https://www.omegle.com). Op Omegle kan je van te voren je 'interesses' opschrijven en kun je matchen op basis van die 'interesses'. Dat is ook ongeveer wat ik wil doen, maar dan iets uitgebreider. Ik wil dat je die voorkeuren ook echt kan opslaan, zodat je niet de heeltijd het hele vragenlijstje opnieuw moet invullen, want daar heeft niemand tijd voor.
 
 ## Wireframes
-<img width="911" alt="wireframes1" src="https://user-images.githubusercontent.com/94406320/154137039-cc0f79db-d2d6-4d1f-b9c3-f31a50adbaed.png">
-<img width="911" alt="wireframes" src="https://user-images.githubusercontent.com/94406320/154137019-3e9227f7-51e6-43ee-9929-ddfe2930466a.png">
+
