@@ -8,6 +8,7 @@
 ## Jobstories
 -**Wanneer ik** **wil ik** **zodat ik** 
 -**Wanneer ik** **wil ik** **zodat ik** 
+-**Wanneer ik** **wil ik** **zodat ik** 
 
 ## Gekozen concept
 Mijn concept is om mensen te laten matchen op basis van hun doelen in de sportschool zodat ze een gymbuddy kunnen vinden om samen mee te trainen. Ik heb hiervoor gekozen, omdat ik zelf nieuw ben in de sportschool leven en ik het zelf heel fijn zou vinden om een gymbuddy te hebben waarmee ik doelgericht kan trainen :)
