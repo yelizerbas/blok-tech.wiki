@@ -1,4 +1,6 @@
-## **Jobstories (idee generatie)**
+## Idee generatie
+
+## Jobstories
 -**Wanneer ik** begin aan een creatieve project, **wil ik** ideeën uitwisselen met iemand die de zelfde stijl heeft, **zodat ik** inspiratie op kan doen (zelfde stijl (grafisch ontwerpen, illustratie, kunst etc.))
 
 -**Wanneer ik** ga trainen in de sportschool met een partner, **wil ik** trainen met iemand die de zelfde doelen heeft, **zodat ik** beter mijn eigen doelen kan behalen (sportschool)
@@ -15,11 +17,7 @@ Mijn concept is om mensen te laten matchen op basis van hun doelen in de sportsc
 ## Requirement list 
 * De gebruiker moet zijn doelen voor in de sportschool kunnen aangeven 
 * De gebruiker moet zijn voorkeuren kunnen aanpassen
-* De gebruiker moet kunnen chatten met andere gebruikers om te kijken (of het klikt en ze samen willen sporten)
 * De gebruiker moet de profiel van anderen kunnen zien
-* De gebruiker moet de profiel van anderen kunnen swipen om aan te geven dat hij wel of niet geïnteresseerd is om te sporten met een ander
-* De gebruiker moet een account kunnen aanmaken zodat zij een eigen profiel hebben
-* De gebruiker moet kunnen inloggen met een gebruikersnaam/e-mail en een wachtwoord
 
 ## Doelgroep
 Mijn doelgroep is natuurlijk heel duidelijk. Het gaat om mensen (gymrats👹) die de sportschool redelijk serieus nemen en echt hun doelen willen behalen. Dit willen zij doen door middel van een gymbuddy, omdat ze samen trainen ook leuk vinden. De leeftijd die je er voor kan nemen is best ruim. Vaak merk je wel dat er meer 18 plussers in de sportschool zijn, omdat je als kind niet echt naar de sportschool mag mits je begeleiding meeneemt. Ook zijn er genoeg oude mensen in de sportschool. Dit betekend dat mijn doelgroep tussen de 18-65 zou kunnen liggen. Er van uitgaand dat oudere mensen niet zo heel goed om kunnen gaan met de nieuwste technologie, valt mijn doelgroep rond de 18-40 jaar oud. Het geslacht boeit niet. Dus eigelijk alle gymrats tussen de 18 en 40 jaar oud. 
