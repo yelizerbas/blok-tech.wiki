@@ -6,10 +6,11 @@
 * Mensen matchen op basis van hun favoriete games zodat ze mensen kunnen vinden om samen online games mee te kunnen spelen.
 
 ## Jobstories
-* -**Wanneer ik** de app open **wil ik** mijn voorkeuren kunnen aangeven **zodat ik** de resultaten zie die ik wil hebben
-* -**Wanneer ik** van doel verander **wil ik** mijn voorkeur kunnen aanpassen **zodat ik** ook andere gymbuddies kan vinden
-* -**Wanneer ik** de resultaten zie **wil ik** mensen weg kunnen halen waar ik niet in geïnteresseerd ben **zodat ik** mij er niet aan stoor
-* -**Wanneer ik** een profiel zie **wil ik** wat informatie kunnen zien over een persoon **zodat ik** een beter beeld heb bij een persoon
+-**Wanneer ik** de app open **wil ik** mijn voorkeuren kunnen aangeven **zodat ik** de resultaten zie die ik wil hebben
+-**Wanneer ik** van doel verander **wil ik** mijn voorkeur kunnen aanpassen **zodat ik** ook andere gymbuddies kan vinden
+-**Wanneer ik** de resultaten zie **wil ik** mensen weg kunnen halen waar ik niet in geïnteresseerd ben **zodat ik** mij er niet aan stoor
+-**Wanneer ik** een profiel zie **wil ik** wat informatie kunnen zien over een persoon **zodat ik** een beter beeld heb bij een persoon
+
 ## Gekozen concept
 Mijn concept is om mensen te laten matchen op basis van hun doelen in de sportschool zodat ze een gymbuddy kunnen vinden om samen mee te trainen. Ik heb hiervoor gekozen, omdat ik zelf nieuw ben in de sportschool leven en ik het zelf heel fijn zou vinden om een gymbuddy te hebben waarmee ik doelgericht kan trainen :)
 
