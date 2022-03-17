@@ -12,7 +12,7 @@ In mijn eigen readme wil ik graag het volgende hebben:
 * Een verwijzing naar mij license 
 * Contact
 
-Ook wil ik gebruik maken van emoji's om het wat levendiger te maken.
+Ook wil ik gebruik maken van emoji's om het wat levendiger te maken, en omdat ik er zelf veel van houd.
 
 ## License
 Aangezien ik zelf nooit eerder een license aan heb gemaakt, moest ik eerst uitvogelen wat verschillende licenses inhielden. Ik wist al wel dat ik een licensie wilde waarbij mensen mijn dingen morgen gebruiken. De einge eis die ik wel wilde hebben is dat als mijn werk wordt gebruikt, mijn naam er ook bij staat. Voor de rest maakte het mij niet zo veel uit. 
