@@ -27,7 +27,7 @@ Ik heb er voor gekozen om je voorkeuren te kunnen filteren.
 Voor iedereen zijn de doelen in de sportschool anders. Daarom is het voor mijn doelgroep heel belangrijk dat ze goed kunnen aangeven waar ze precies naar opzoek zijn. De een wilt aankomen, de ander wilt afvallen en de ander wilt vet verliezen etc. Zo kunnen ze een gymbuddy vinden die de perfecte match is. 
 
 ## Onderzoek
-Ik vind het erg lastig om onderzoek te doen. Ik ken zelf namelijk niet echt een applicatie waarbij je voorkeuren kan filteren en kan opslaan behalve Tinder en [Omegle](https://www.omegle.com). Op Omegle kan je van te voren je 'interesses' opschrijven en kun je matchen op basis van die 'interesses'. Dat is ook ongeveer wat ik wil doen, maar dan iets uitgebreider. Ik wil dat je die voorkeuren ook echt kan opslaan, zodat je niet de heeltijd het hele vragenlijstje opnieuw moet invullen, want daar heeft niemand tijd voor.
+
 
 ## Wireframes
 
