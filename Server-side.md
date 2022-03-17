@@ -19,6 +19,8 @@ Om dit project te kunnen maken heb ik uiteraard een templating engine nodig In d
 
 Ik kies voor handlebars. Vooral omdat ik nog nooit met een templating engine heb gewerkt. Het is voor mij dus echt belangrijk dat het leesbaar is, want ik vind nogal lastig allemaal. Het zou dus niet verstandig zijn voor mij om ejs te kiezen want <% %> overal in je code zien staan is een stuk minder overzichtelijk dan {{}}. Ook merk ik dat anderen handlebars kiezen. Dus zou het handig zijn als ik ook handlebars heb zodat ik beter hulp kan krijgen van mijn docent, maar ook van mijn medestudenten. En er is veel uitleg te vinden op het internet over handlebars wat ik ook weg goed kan gebruiken als noob.
 
+Bronnen: * https://www.slant.co/options/181/~handlebars-js-review
+* https://www.slant.co/options/184/~ejs-review
 
 ## Database structure
 Om dit project werkende te krijgen heb ik een database gebruikt. Een database is een soort grote ladekast met allemaal informatie. Binnen de ladekast heb je laatjes en in die laatjes zit nog meer informatie/data. Je kunt dan zelf kiezen welke informatie je nodig hebt uit de database en deze koppelen aan jouw applicatie. 
