@@ -1,9 +1,13 @@
 ## Templating enigine
-Om dit project te kunnen maken heb ik uiteraard een templating engine nodig In deze tijd is er zo veel keuze dat je keuze stress kan krijgen. Om dit te voorkomen heb ik twee templating engines gepakt en bekeken, zodat ik een beter beeld kreeg bij deze templating engines en daardoor de juiste keuze voor mij kon maken. Ik heb gekozen om Handlebars en ejs te bekijken, dit omdat deze templating engines erg populair zijn.
+Om dit project te kunnen maken heb ik uiteraard een templating engine nodig In deze tijd is er zo veel keuze dat je keuze stress kan krijgen. Om dit te voorkomen heb ik twee templating engines gepakt en bekeken, zodat ik een beter beeld kreeg bij deze templating engines en daardoor de juiste keuze voor mij kon maken. Ik heb gekozen om Handlebars en ejs te bekijken, omdat deze templating engines erg populair zijn.
 
-Ik had eerst ejs gedownload, maar het ging al gelijk mis. Ik probeerde het te installeren en te renderen door middel van dit [filmpje](https://www.youtube.com/watch?v=A01KtJTv1oc&t=912s). Ik had het stap voor stap gevolgd, maar het werkte niet. Toen hoorde ik van anderen dat handlebars makkelijker en overzichtelijker is dan ejs, dus had ik dat geprobeerd. Hbs lukte wel in een keer. Ik vond het gelijk ook een stuk leesbaarder dan ejs.
+###ejs
 
-Ik kies voor dus handlebars. Vooral omdat ik nog nooit met een templating engine heb gewerkt. Het is voor mij dus echt belangrijk dat het leesbaar is, want ik vind nogal lastig allemaal. Het zou dus niet verstandig zijn voor mij om ejs te kiezen want <% %> overal in je code zien staan is een stuk minder overzichtelijk dan {{}}. Ook merk ik dat anderen handlebars kiezen. Dus zou het handig zijn als ik ook handlebars heb zodat ik beter hulp kan krijgen van mijn docent, maar ook van mijn medestudenten.
+###handlebars
+
+
+
+Ik kies voor handlebars. Vooral omdat ik nog nooit met een templating engine heb gewerkt. Het is voor mij dus echt belangrijk dat het leesbaar is, want ik vind nogal lastig allemaal. Het zou dus niet verstandig zijn voor mij om ejs te kiezen want <% %> overal in je code zien staan is een stuk minder overzichtelijk dan {{}}. Ook merk ik dat anderen handlebars kiezen. Dus zou het handig zijn als ik ook handlebars heb zodat ik beter hulp kan krijgen van mijn docent, maar ook van mijn medestudenten. 
 
 
 ## Database structure
@@ -15,5 +19,3 @@ Ook kun je zelf informatie terugsturen naar de database. Dit doe ik met een dele
 
 Dus hoe ziet het er dan uit in een afbeelding?
 <img width="911" alt="database" src="https://user-images.githubusercontent.com/94406320/158055610-71deeabd-017c-4bff-81c3-d6b6dcc0dfa6.png">
-
-
