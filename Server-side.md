@@ -2,12 +2,22 @@
 Om dit project te kunnen maken heb ik uiteraard een templating engine nodig In deze tijd is er zo veel keuze dat je keuze stress kan krijgen. Om dit te voorkomen heb ik twee templating engines gepakt en bekeken, zodat ik een beter beeld kreeg bij deze templating engines en daardoor de juiste keuze voor mij kon maken. Ik heb gekozen om Handlebars en ejs te bekijken, omdat deze templating engines erg populair zijn.
 
 ###ejs
+| Voordelen  | Nadelen |
+| -------- | ----------- |
+| Het heeft een hele goede ingebouwde error systeem waardoor je super snel je fouten kunt vinden| Het is lastiger lezen door <%%>|
+| Het is een enorm snelle template engine| Je kunt stukken code niet hergebruiken|
+| Als je goed bent in javascript kun je ejs ook makkelijk leren wat het lijkt op elkaar| |
+
 
 ###handlebars
+| Voordelen  | Nadelen |
+| -------- | ----------- |
+| Het is een stuk makkelijker lezen door  {{}}| Er zijn niet veel text editors support, zoals autocomplete |
+| Er valt veel over te vinden op het internet| In andere talen heb je er niet veel aan omdat het alleen html code is|
+| Je kan makkelijk code van het internet kopiëren en plakken| |
 
 
-
-Ik kies voor handlebars. Vooral omdat ik nog nooit met een templating engine heb gewerkt. Het is voor mij dus echt belangrijk dat het leesbaar is, want ik vind nogal lastig allemaal. Het zou dus niet verstandig zijn voor mij om ejs te kiezen want <% %> overal in je code zien staan is een stuk minder overzichtelijk dan {{}}. Ook merk ik dat anderen handlebars kiezen. Dus zou het handig zijn als ik ook handlebars heb zodat ik beter hulp kan krijgen van mijn docent, maar ook van mijn medestudenten. 
+Ik kies voor handlebars. Vooral omdat ik nog nooit met een templating engine heb gewerkt. Het is voor mij dus echt belangrijk dat het leesbaar is, want ik vind nogal lastig allemaal. Het zou dus niet verstandig zijn voor mij om ejs te kiezen want <% %> overal in je code zien staan is een stuk minder overzichtelijk dan {{}}. Ook merk ik dat anderen handlebars kiezen. Dus zou het handig zijn als ik ook handlebars heb zodat ik beter hulp kan krijgen van mijn docent, maar ook van mijn medestudenten. En er is veel uitleg te vinden op het internet over handlebars wat ik ook weg goed kan gebruiken als noob.
 
 
 ## Database structure
