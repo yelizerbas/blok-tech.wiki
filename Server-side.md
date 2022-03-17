@@ -1,7 +1,7 @@
 ## Templating enigine
 Om dit project te kunnen maken heb ik uiteraard een templating engine nodig In deze tijd is er zo veel keuze dat je keuze stress kan krijgen. Om dit te voorkomen heb ik twee templating engines gepakt en bekeken, zodat ik een beter beeld kreeg bij deze templating engines en daardoor de juiste keuze voor mij kon maken. Ik heb gekozen om Handlebars en ejs te bekijken, omdat deze templating engines erg populair zijn.
 
-###ejs
+### ejs
 | Voordelen  | Nadelen |
 | -------- | ----------- |
 | Het heeft een hele goede ingebouwde error systeem waardoor je super snel je fouten kunt vinden| Het is lastiger lezen door <%%>|
@@ -9,7 +9,7 @@ Om dit project te kunnen maken heb ik uiteraard een templating engine nodig In d
 | Als je goed bent in javascript kun je ejs ook makkelijk leren wat het lijkt op elkaar| |
 
 
-###handlebars
+### handlebars
 | Voordelen  | Nadelen |
 | -------- | ----------- |
 | Het is een stuk makkelijker lezen door  {{}}| Er zijn niet veel text editors support, zoals autocomplete |
