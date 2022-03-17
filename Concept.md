@@ -51,4 +51,8 @@ Voor iedereen zijn de doelen in de sportschool anders. Daarom is het voor mijn d
 * De gebruiker moet de profiel van anderen kunnen zien
 
 ## Wireframes
+<img width="194" alt="Schermafbeelding 2022-03-17 om 22 56 46" src="https://user-images.githubusercontent.com/94406320/158901272-a27157a7-4672-4bca-9d95-2c4d9ca0c4de.png">
+<img width="194" alt="Schermafbeelding 2022-03-17 om 22 57 14" src="https://user-images.githubusercontent.com/94406320/158901314-1f24e704-d56d-40ee-9fe3-952b20878da7.png">
+
+
 
