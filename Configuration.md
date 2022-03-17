@@ -20,6 +20,15 @@ Aangezien ik zelf nooit eerder een license aan heb gemaakt, moest ik eerst uitvo
 Ik ben wezen googelen en kwam op een artikel van [Fast Company](https://www.fastcompany.com/3014553/what-coders-should-know-about-copyright-licensing). Hierin staan kort de meest gekozen licenses beschreven. Na het lezen van de licenses vond ik de MIT license het beste bij mij passen dus heb ik deze gekozen voor mijn repository. 
 
 ## Version Control
+Tijdens het project had ik helemaal geen idee dat de commit messages serieus genomen moeten worden. Ik denk dat het mij compleet voorbij is gevolgen tijdens de uitleg in de lessen. Daarom zijn de commit messages die ik nu heb toegepast totaal onserieus. Nu ik dit weet wil ik het tijdens de team gedeelte van dit project wel serieus gaan nemen. Dus ben ik wezen kijken hoe ik het het beste kan gaan aanpakken voor het team gedeelte.
+
+Om een goede commit te schrijven zijn er ook een aantal basisregels die erg handig zijn om te hanteren. Het is van belang om het onderwerp en de body van het bericht apart te houden. Zo houd je het overzichtelijk. Ook hoort een bericht niet langer dan 50-72 karakters te hebben. Een commit message hoort kort, maar erg duidelijk te zijn. Dus "verandering in login functie" is een stuk minder duidelijk dan "32 karakter login probleem opgelost". Je hebt er dan gelijk een beter beeld bij van wat er is opgelost. 
+
+Maar wat is dan de beste manier voor mij? Zelf houd ik enorm veel van emoji's, omdat ze leuk zijn, maar ook omdat het best handig is als je iets wilt aangeven. Zelf heb ik een eigen lijstje waarmee ik dingen afvink met emoji's. Dit vind ik best fijn werken. Ook scheelt het karakters.
+
+
+
+
 
 ## Text Editor
 Ik heb sinds het eerste jaar altijd VScode gebruikt. Dit omdat het was aangeraden door de docenten. Ik wist niks over code editors dus had ik het gewoon maar gedownload. Maar het leek mij leuk om alsnog te kijken naar een andere optie, want misschien werkt dat wellicht beter voor mij. Ik heb daarom VScode en atom met elkaar vergeleken. Ik heb atom gekozen, omdat het een erg populaire code editor is, dus daar was ik wel benieuwd naar.
