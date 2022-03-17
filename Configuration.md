@@ -61,8 +61,8 @@ Maar wat is dan de beste manier voor mij? Zelf houd ik enorm veel van emoji's, o
 
 * 🍱 middelen toevoegen of bijwerken.
 
-Bronnen: *https://www.toolsqa.com/git/writing-good-commit-messages/
-         *https://reflectoring.io/meaningful-commit-messages/
+Bronnen: * https://www.toolsqa.com/git/writing-good-commit-messages/
+         * https://reflectoring.io/meaningful-commit-messages/
 
 ## Text Editor
 Ik heb sinds het eerste jaar altijd VScode gebruikt. Dit omdat het was aangeraden door de docenten. Ik wist niks over code editors dus had ik het gewoon maar gedownload. Maar het leek mij leuk om alsnog te kijken naar een andere optie, want misschien werkt dat wellicht beter voor mij. Ik heb daarom VScode en atom met elkaar vergeleken. Ik heb atom gekozen, omdat het een erg populaire code editor is, dus daar was ik wel benieuwd naar.
@@ -85,9 +85,9 @@ Atom is wat groter om te downloaden, daarom kan het nog wel eens voorkomen dat h
 Ik heb uiteindelijk gekozen voor VScode. Dit vooral omdat ik het al gewend ben. Wel zou ik een keer atom willen proberen voor een volgend project waar ik GitHub voor moet gebruiken, dit omdat de support tussen die twee erg goed is.
 
 Bronnen:
-*https://medium.com/@p.sunny2831/vs-code-or-atom-f5dcb28fff08
-*https://www.capterra.com/p/186634/Visual-Studio-Code/reviews/#:~:text=Cons%3A%20Many%20fragmented%20plugins%20(you,management%20is%20confusing%20and%20fragmented)
-*https://firstlawcomic.com/what-are-advantages-of-visual-studio-code/#What_are_advantages_of_Visual_Studio_code
+* https://medium.com/@p.sunny2831/vs-code-or-atom-f5dcb28fff08
+* https://www.capterra.com/p/186634/Visual-Studio-Code/reviews/#:~:text=Cons%3A%20Many%20fragmented%20plugins%20(you,management%20is%20confusing%20and%20fragmented)
+* https://firstlawcomic.com/what-are-advantages-of-visual-studio-code/#What_are_advantages_of_Visual_Studio_code
 
 ## Command Line
 
