@@ -33,7 +33,33 @@ Om een goede commit te schrijven zijn er een aantal basisregels die erg handig z
 
 Een commit message hoort kort, maar erg duidelijk te zijn. Dus "verandering in login functie" is een stuk minder duidelijk dan "32 karakter login probleem opgelost". Je hebt er dan gelijk een beter beeld bij van wat er is opgelost. 
 
-Maar wat is dan de beste manier voor mij? Zelf houd ik enorm veel van emoji's, omdat ze leuk zijn, maar ook omdat het best handig is als je iets wilt aangeven. Zelf heb ik een eigen lijstje waarmee ik dingen afvink met emoji's. Dit vind ik best fijn werken. Ook scheelt het karakters.
+Maar wat is dan de beste manier voor mij? Zelf houd ik enorm veel van emoji's, omdat ze leuk zijn, maar ook omdat het best handig is als je iets wilt aangeven. Zelf heb ik een eigen lijstje waarmee ik dingen afvink met emoji's. Dit vind ik best fijn werken. Nu is er toevallig al een "emoji guide" voor commit messages voor Github. Dit heet [Gitmoji](https://gitmoji.dev). Hierin staat welke emoji hoort bij welke commit message. Dit is super handig, want zo snapt iedereen wat je bedoelt met een emoji, en ben je niet de enige die het begrijpt. Dit gaan waarschijnlijk mijn meest gebruikte emojis worden van de Gitmojin guide;
+
+* 🔥 code of bestanden verwijderen.
+
+* 🐛 een bug repareren.
+
+* ✨ Introduceer nieuwe functies.
+
+* 📝 documentatie toevoegen of bijwerken.
+
+* 💄 de gebruikersinterface en stijlbestanden toevoegen of bijwerken.
+
+* 🎉 Begin een project.
+
+* ✅ Tests toevoegen, bijwerken of slagen.
+
+* 🚨 compiler / linter-waarschuwingen repareren.
+
+* 🚧 Werk in uitvoering.
+
+* 🙈 Een .gitignore-bestand toevoegen of bijwerken.
+
+* 📦️ gecompileerde bestanden of pakketten toevoegen of bijwerken.
+
+* 🚚 Verplaatsen of hernoemen van bronnen.
+
+* 🍱 Middelen toevoegen of bijwerken.
 
 Bronnen: https://www.toolsqa.com/git/writing-good-commit-messages/
          https://reflectoring.io/meaningful-commit-messages/
