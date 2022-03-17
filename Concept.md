@@ -26,15 +26,15 @@ Voordelen:
 * Je kan niet kiezen voor de sportschool
 * Er zitten voor mijn gevoel niet heel veel Nederlandse gebruikers op. De dichtbij zijnde gebruiker vanaf mij thuis is 15 km verder op.
 
-<img src="https://user-images.githubusercontent.com/94406320/158841293-8dae2990-4cd4-42b3-9326-886df905b42f.PNG" width="100" height="200">
-<img src="https://user-images.githubusercontent.com/94406320/158841333-61982678-dac3-441c-a579-a469adc6465f.PNG" width="100" height="200">
-<img src="https://user-images.githubusercontent.com/94406320/158841363-885c697d-04b3-4646-bb4a-11402d50fe3c.PNG" width="100" height="200">
-<img src="https://user-images.githubusercontent.com/94406320/158841371-8faa2e3c-975f-44ed-af8c-48b1e4114d99.PNG" width="100" height="200">
-<img src="https://user-images.githubusercontent.com/94406320/158841385-ca857636-2e84-40f0-96af-9c2bfe613ec0.PNG" width="100" height="200">
+<img src="https://user-images.githubusercontent.com/94406320/158841293-8dae2990-4cd4-42b3-9326-886df905b42f.PNG" width="200" height="450">
+<img src="https://user-images.githubusercontent.com/94406320/158841333-61982678-dac3-441c-a579-a469adc6465f.PNG" width="200" height="450">
+<img src="https://user-images.githubusercontent.com/94406320/158841363-885c697d-04b3-4646-bb4a-11402d50fe3c.PNG" width="200" height="450">
+<img src="https://user-images.githubusercontent.com/94406320/158841371-8faa2e3c-975f-44ed-af8c-48b1e4114d99.PNG" width="200" height="450">
+<img src="https://user-images.githubusercontent.com/94406320/158841385-ca857636-2e84-40f0-96af-9c2bfe613ec0.PNG" width="200" height="450">
 
 
 
-Conclusie
+###Conclusie
 Nadat ik deze apps heb gezien, merk ik dat filteren best een belangrijk deel van de app is. Zonder het filteren is het best lastig om een goede partner te vinden. Ook is chatten erg belangrijk. Ik kies er dus voor om een filterfunctie te gaan maken, omdat chatten best lastig schijnt te zijn.
 
 ## Gekozen concept
