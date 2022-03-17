@@ -113,6 +113,44 @@ Bronnen:
 
 
 ## Coding standards
+Een document moet goed leesbaar kunnen zijn voor iedereen. Zo kan iedereen een document openen en precies begrijpen wat er staat. Dit is erg handig als je samen werkt of als je opzoek bent naar oplossingen voor jouw eigen code, want hierdoor kun je ook andermans code beter begrijpen. Hoe je dit doet verschilt een beetje per persoon. 
+
+Zelf vind ik het altijd erg fijn om aan te geven in CSS wat wat is. Dit doe in dmv grote blokjes. Hierin staat een kopje waarmee ik aangeef wat het stijlt. Ik doe het op de volgende manier;
+
+'''
+/********************************************
+*********************************************
+******************KNOPPEN********************
+*********************************************
+********************************************/
+'''
+
+Mocht ik nog extra informatie kwijt willen bij stukjes code doe ik het met een kleiner blokje;
+'''
+/*********************************
+************knop header***********
+**********************************/
+'''
+
+In mijn index.js heb ik ook nog wat comments staan. Deze leggen dan kort uit wat er gebeurd binnen de functie. Zo snap je beter wat er precies gebeurd.
+
+'''
+app.post("/formulier", async(req, res) => {
+
+  const persoon = await utilsDB(client); 
+
+  console.log(req.body);
+  // filter personen
+  const filteredPersoon = persoon.filter((persoon) => {
+    // stop het item alleen in de array wanneer onderstaande regel 'true' is, dus als de doelen overeen komen met de radiobutton
+    return persoon.doelen == req.body.doelen;
+  });
+  //render zelfde pagina, maar met de gefilterde personen
+  res.render("filteren", {
+    persoon: filteredPersoon
+  });
+});
+'''
 
 
 ## Linters
