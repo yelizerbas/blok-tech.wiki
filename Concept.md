@@ -30,6 +30,7 @@ Voordelen:
 ![IMG_0784 width=100](https://user-images.githubusercontent.com/94406320/158841363-885c697d-04b3-4646-bb4a-11402d50fe3c.PNG)
 ![IMG_0785 width=100](https://user-images.githubusercontent.com/94406320/158841371-8faa2e3c-975f-44ed-af8c-48b1e4114d99.PNG)
 ![IMG_0786 width=100](https://user-images.githubusercontent.com/94406320/158841385-ca857636-2e84-40f0-96af-9c2bfe613ec0.PNG)
+<img src="https://your-image-url.type" width="100" height="100">
 
 
 
