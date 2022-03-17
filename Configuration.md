@@ -57,9 +57,9 @@ Maar wat is dan de beste manier voor mij? Zelf houd ik enorm veel van emoji's, o
 
 * 📦️ gecompileerde bestanden of pakketten toevoegen of bijwerken.
 
-* 🚚 Verplaatsen of hernoemen van bronnen.
+* 🚚 verplaatsen of hernoemen van bronnen.
 
-* 🍱 Middelen toevoegen of bijwerken.
+* 🍱 middelen toevoegen of bijwerken.
 
 Bronnen: https://www.toolsqa.com/git/writing-good-commit-messages/
          https://reflectoring.io/meaningful-commit-messages/
