@@ -117,24 +117,24 @@ Een document moet goed leesbaar kunnen zijn voor iedereen. Zo kan iedereen een d
 
 Zelf vind ik het altijd erg fijn om aan te geven in CSS wat wat is. Dit doe in dmv grote blokjes. Hierin staat een kopje waarmee ik aangeef wat het stijlt. Ik doe het op de volgende manier;
 
-'''
+```
 /********************************************
 *********************************************
 ******************KNOPPEN********************
 *********************************************
 ********************************************/
-'''
+```
 
 Mocht ik nog extra informatie kwijt willen bij stukjes code doe ik het met een kleiner blokje;
-'''
+```
 /*********************************
 ************knop header***********
 **********************************/
-'''
+```
 
 In mijn index.js heb ik ook nog wat comments staan. Deze leggen dan kort uit wat er gebeurd binnen de functie. Zo snap je beter wat er precies gebeurd.
 
-'''
+```
 app.post("/formulier", async(req, res) => {
 
   const persoon = await utilsDB(client); 
@@ -150,7 +150,7 @@ app.post("/formulier", async(req, res) => {
     persoon: filteredPersoon
   });
 });
-'''
+```
 
 
 ## Linters
