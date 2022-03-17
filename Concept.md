@@ -5,6 +5,8 @@
 * Mensen matchen op basis van kamers/huisgenoten die ze zoeken zodat ze hun perfecte kamer of huisgenoot kunnen vinden.
 * Mensen matchen op basis van hun favoriete games zodat ze mensen kunnen vinden om samen online games mee te kunnen spelen.
 
+## Gekozen concept
+Mijn concept is om mensen te laten matchen op basis van hun doelen in de sportschool zodat ze een gymbuddy kunnen vinden om samen mee te trainen. Ik heb hiervoor gekozen, omdat ik zelf nieuw ben in de sportschool leven en ik het zelf heel fijn zou vinden om een gymbuddy te hebben waarmee ik doelgericht kan trainen :)
 ## Jobstories
 - **Wanneer ik** de app open **wil ik** mijn voorkeuren kunnen aangeven **zodat ik** de resultaten zie die ik wil hebben
 - **Wanneer ik** van doel verander **wil ik** mijn voorkeur kunnen aanpassen **zodat ik** ook andere gymbuddies kan vinden
@@ -34,9 +36,6 @@ Voordelen:
 
 ### Conclusie
 Nadat ik deze apps heb gezien, merk ik dat filteren best een belangrijk deel van de app is. Zonder het filteren is het best lastig om een goede partner te vinden. Ook is chatten erg belangrijk. Ik kies er dus voor om een filterfunctie te gaan maken, omdat chatten best lastig schijnt te zijn.
-
-## Gekozen concept
-Mijn concept is om mensen te laten matchen op basis van hun doelen in de sportschool zodat ze een gymbuddy kunnen vinden om samen mee te trainen. Ik heb hiervoor gekozen, omdat ik zelf nieuw ben in de sportschool leven en ik het zelf heel fijn zou vinden om een gymbuddy te hebben waarmee ik doelgericht kan trainen :)
 
 ## Requirement list 
 * De gebruiker moet zijn doelen voor in de sportschool kunnen aangeven 
