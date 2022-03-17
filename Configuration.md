@@ -90,14 +90,26 @@ Bronnen:
 * https://firstlawcomic.com/what-are-advantages-of-visual-studio-code/#What_are_advantages_of_Visual_Studio_code
 
 ## Command Line
-Een Command line interface is een betere manier van het onderhouden van jouw documenten. Dit doe je met een terminal. In de terminal kun je Command lines typen. Met de Command lines kun je aangeven wat je wilt dat er gebeurd. Als gewone gebruiker van een laptop heb je hier niet zoveel aan maar als developer wel. Dit omdat je zo je documenten beter kan onderhouden. Ook is het erg handig als je met cloud wilt werken. Wel moet je de commando's goed kennen. Er zijn enorm veel commando's, in het tabelletje kun je een aantal commando's zien die erg handig zijn om te weten;
+Een Command line interface is een betere manier van het onderhouden van jouw documenten. Dit doe je met een terminal. In de terminal kun je Command lines typen. Met de Command lines kun je aangeven wat je wilt dat er gebeurd. Als gewone gebruiker van een laptop heb je hier niet zoveel aan maar als developer wel. Dit omdat je zo je documenten beter kan onderhouden. Ook is het erg handig als je met cloud wilt werken. Wel moet je de commando's goed kennen. Er zijn enorm veel commando's, in het tabelletje kun je een aantal commando's zien die ik heb gebruikt tijdens dit project die erg handig zijn om te weten;
 
 | Command  | bechrijving |
-| ------------- | ------------- |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
+| -------- | ----------- |
+|git clone |     Bestaande code van een repository downloaden.|
+|git status |	Laat je alle belangrijke informatie zien.|
+|git pull|	Updates van je GitHub ophalen.|
+|git add|	Alle wijzigingen meegeven aan je eerstvolgende commit.|
+|git commit|	Jouw wijzigingen vaststellen.|
+|git commit -m " "|	Bericht toevoegen om aan te geven wat je hebt gedaan.|
+|git push|	De commit versturen naar je Github repository.|
+|git pull|	Updates van je GitHub ophalen.|
+|ls| Een lijst van alle documenten en bestanden die zich in de map bevinden.|
+|cd| Navigeren tussen de verschillende mappen binnen jouw map.|
+|start| Een document openen of een applicatie starten.|
+|install| Hiermee kun je alles installeren.|
+
+bronnen: * https://www.dataquest.io/blog/why-learn-the-command-line/
+* https://devblogs.microsoft.com/scripting/table-of-basic-powershell-commands/
+
 
 ## Coding standards
 
