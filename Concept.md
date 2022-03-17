@@ -7,11 +7,15 @@
 
 ## Gekozen concept
 Mijn concept is om mensen te laten matchen op basis van hun doelen in de sportschool zodat ze een gymbuddy kunnen vinden om samen mee te trainen. Ik heb hiervoor gekozen, omdat ik zelf nieuw ben in de sportschool leven en ik het zelf heel fijn zou vinden om een gymbuddy te hebben waarmee ik doelgericht kan trainen :)
+
 ## Jobstories
 - **Wanneer ik** de app open **wil ik** mijn voorkeuren kunnen aangeven **zodat ik** de resultaten zie die ik wil hebben
 - **Wanneer ik** van doel verander **wil ik** mijn voorkeur kunnen aanpassen **zodat ik** ook andere gymbuddies kan vinden
 - **Wanneer ik** de resultaten zie **wil ik** mensen weg kunnen halen waar ik niet in geïnteresseerd ben **zodat ik** mij er niet aan stoor
 - **Wanneer ik** een profiel zie **wil ik** wat informatie kunnen zien over een persoon **zodat ik** een beter beeld heb bij een persoon
+
+## Doelgroep
+Mijn doelgroep is natuurlijk heel duidelijk. Het gaat om mensen (gymrats👹) die de sportschool redelijk serieus nemen en echt hun doelen willen behalen. Dit willen zij doen door middel van een gymbuddy, omdat ze samen trainen ook leuk vinden. De leeftijd die je er voor kan nemen is best ruim. Vaak merk je wel dat er meer 18 plussers in de sportschool zijn, omdat je als kind niet echt naar de sportschool mag mits je begeleiding meeneemt. Ook zijn er genoeg oude mensen in de sportschool. Dit betekend dat mijn doelgroep tussen de 18-65 zou kunnen liggen. Er van uitgaand dat oudere mensen niet zo heel goed om kunnen gaan met de nieuwste technologie, valt mijn doelgroep rond de 18-40 jaar oud. Het geslacht boeit niet. Dus eigelijk alle gymrats tussen de 18 en 40 jaar oud. 
 
 ## Onderzoek
 In het begin van een project is het handig om een concurrentieonderzoek te doen. Hierdoor kun je een goed beeld hebben van wat anderen doen. Je kunt dan de goede dingen die zij doen overnemen en de slechte dingen weglaten. Zo maak je jouw project beter. In mijn geval heb ik het internet afgezocht naar een concurrent. Veel van de apps die ik zag staan niet in de appstore voor ons, omdat wij in Nederland wonen. Dit maakt het wat lastiger voor mij om een concurrentieonderzoek te doen. De twee apps die ik heb kunnen vinden zijn Smatch en Sportpartner. Om een of andere reden kon ik helaas geen account aanmaken bij sportpartners dus heb ik deze niet kunne bekijken.
@@ -37,21 +41,14 @@ Voordelen:
 ### Conclusie
 Nadat ik deze apps heb gezien, merk ik dat filteren best een belangrijk deel van de app is. Zonder het filteren is het best lastig om een goede partner te vinden. Ook is chatten erg belangrijk. Ik kies er dus voor om een filterfunctie te gaan maken, omdat chatten best lastig schijnt te zijn.
 
-## Requirement list 
-* De gebruiker moet zijn doelen voor in de sportschool kunnen aangeven 
-* De gebruiker moet zijn voorkeuren kunnen aanpassen
-* De gebruiker moet de profiel van anderen kunnen zien
-
-## Doelgroep
-Mijn doelgroep is natuurlijk heel duidelijk. Het gaat om mensen (gymrats👹) die de sportschool redelijk serieus nemen en echt hun doelen willen behalen. Dit willen zij doen door middel van een gymbuddy, omdat ze samen trainen ook leuk vinden. De leeftijd die je er voor kan nemen is best ruim. Vaak merk je wel dat er meer 18 plussers in de sportschool zijn, omdat je als kind niet echt naar de sportschool mag mits je begeleiding meeneemt. Ook zijn er genoeg oude mensen in de sportschool. Dit betekend dat mijn doelgroep tussen de 18-65 zou kunnen liggen. Er van uitgaand dat oudere mensen niet zo heel goed om kunnen gaan met de nieuwste technologie, valt mijn doelgroep rond de 18-40 jaar oud. Het geslacht boeit niet. Dus eigelijk alle gymrats tussen de 18 en 40 jaar oud. 
-
 ## Feature
 Ik heb er voor gekozen om je voorkeuren te kunnen filteren.
 Voor iedereen zijn de doelen in de sportschool anders. Daarom is het voor mijn doelgroep heel belangrijk dat ze goed kunnen aangeven waar ze precies naar opzoek zijn. De een wilt aankomen, de ander wilt afvallen en de ander wilt vet verliezen etc. Zo kunnen ze een gymbuddy vinden die de perfecte match is. 
 
-
- 
-
+## Requirement list 
+* De gebruiker moet zijn doelen voor in de sportschool kunnen aangeven 
+* De gebruiker moet zijn voorkeuren kunnen aanpassen
+* De gebruiker moet de profiel van anderen kunnen zien
 
 ## Wireframes
 
