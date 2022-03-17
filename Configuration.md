@@ -1,5 +1,5 @@
 ## Readme
-Voordat ik wilde beginnen met de readme had ik wel een idee nodig van wat ik er in wilde zetten. Ik ben wezen kijken op Github, ik heb veel verschillende readme's gezien, maar eentje sprong er uit voor mij. De readme van [AppFlowy-IO](https://github.com/AppFlowy-IO/AppFlowy) viel mij op, omdat ze op een hele open en verwekomende toon praten. Ook hebben ze een lekker duidelijke indeling en een goede tekts waarbij de hun project uitleggen. Dit wilde ik graag ook voor mijn readme, dus heb ik deze als voorbeeld genomen. 
+Voordat ik wilde beginnen met de readme had ik wel een idee nodig van wat ik er in wilde zetten. Ik ben wezen kijken op Github, ik heb veel verschillende readme's gezien, maar eentje sprong er uit voor mij. De readme van [AppFlowy-IO](https://github.com/AppFlowy-IO/AppFlowy) viel mij op, omdat ze op een hele open en verwekomende toon praten. Ook hebben ze een lekker duidelijke indeling en een goede tekst waarbij de hun project uitleggen. Dit wilde ik graag ook voor mijn readme, dus heb ik deze als voorbeeld genomen. 
 
 Ook heb ik nog opgezocht naar wat een goede readme zou zijn. Ik had een goede template gevonden van [othneildrew](https://github.com/othneildrew/Best-README-Template) Ze laten heel duidelijk zien wat handig is om op jouw readme te hebben staan. Dit is voor mij ook een hele handige template geweest. Ik heb hierdoor namelijk een beter beeld gekregen van wat er in een readme hoort te staan. Dit heb ik ook gebruikt voor mijn eigen readme.
 
@@ -90,8 +90,14 @@ Bronnen:
 * https://firstlawcomic.com/what-are-advantages-of-visual-studio-code/#What_are_advantages_of_Visual_Studio_code
 
 ## Command Line
+Een Command line interface is een betere manier van het onderhouden van jouw documenten. Dit doe je met een terminal. In de terminal kun je Command lines typen. Met de Command lines kun je aangeven wat je wilt dat er gebeurd. Als gewone gebruiker van een laptop heb je hier niet zoveel aan maar als developer wel. Dit omdat je zo je documenten beter kan onderhouden. Ook is het erg handig als je met cloud wilt werken. Wel moet je de commando's goed kennen. Er zijn enorm veel commando's, in het tabelletje kun je een aantal commando's zien die erg handig zijn om te weten;
 
-
+| Command  | bechrijving |
+| ------------- | ------------- |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
 
 ## Coding standards
 
