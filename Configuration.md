@@ -154,6 +154,25 @@ app.post("/formulier", async(req, res) => {
 
 
 ## Linters
+Linters zorgen ervoor dat je snel en makkelijk errors in jouw code terug kunt vinden. Naast het makkelijker kunnen oplossen van fouten zorgt een linter er ook voor dat je code er altijd uitziet alsof het is geschreven door 1 persoon. Hierdoor is de code een stuk makkelijker te lezen en dus overdraagbaarder, maar welke moet je dan gebruiken? Ik heb twee linters bekeken JSHint en ESLint.
+
+### JSHint
+| Voordelen | Nadelen |
+| -------- | ----------- |
+| Duidelijke en uitgebeide documentatie|  niet gebruiken zonder het .jshintrc file |
+| linting opties van JSHint veranderen naar je eigen voorkeur | Geen duidelijke errors |
+| Het is enorm snel | |
+
+### ESLint
+| Voordelen | Nadelen |
+| -------- | ----------- |
+| Veel support |  lastig voor beginners|
+| Het is customizable | Documentatie is soms verwarrend |
+| Het is gratis te gebruiken | |
+| focust ligt op code review van de kwaliteit van de code| |
+
+Bronnen:
+* https://www.testim.io/blog/eslint-vs-jshint/
 
 
 ## Deployment
