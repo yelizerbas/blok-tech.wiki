@@ -32,9 +32,7 @@ Voordelen:
 <img src="https://user-images.githubusercontent.com/94406320/158841371-8faa2e3c-975f-44ed-af8c-48b1e4114d99.PNG" width="200" height="450">
 <img src="https://user-images.githubusercontent.com/94406320/158841385-ca857636-2e84-40f0-96af-9c2bfe613ec0.PNG" width="200" height="450">
 
-
-
-###Conclusie
+### Conclusie
 Nadat ik deze apps heb gezien, merk ik dat filteren best een belangrijk deel van de app is. Zonder het filteren is het best lastig om een goede partner te vinden. Ook is chatten erg belangrijk. Ik kies er dus voor om een filterfunctie te gaan maken, omdat chatten best lastig schijnt te zijn.
 
 ## Gekozen concept
