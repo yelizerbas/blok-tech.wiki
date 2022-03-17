@@ -17,7 +17,7 @@ Ook wil ik gebruik maken van emoji's om het wat levendiger te maken, en omdat ik
 ## License
 Aangezien ik zelf nooit eerder een license aan heb gemaakt, moest ik eerst uitvogelen wat verschillende licenses inhielden. Ik wist al wel dat ik een licensie wilde waarbij mensen mijn dingen morgen gebruiken. De einge eis die ik wel wilde hebben is dat als mijn werk wordt gebruikt, mijn naam er ook bij staat. Voor de rest maakte het mij niet zo veel uit. 
 
-Ik ben wezen googelen en kwam op een artikel van [Fast Company](https://www.fastcompany.com/3014553/what-coders-should-know-about-copyright-licensing). Hierin staan kort de meest gekozen licenses beschreven. Na het lezen van de licenses vond ik de MIT license het beste bij mij passen dus heb ik deze gekozen voor mijn repository. 
+Ik ben wezen googelen en kwam op een artikel van [Fast Company](https://www.fastcompany.com/3014553/what-coders-should-know-about-copyright-licensing). Hierin staan kort de meest gekozen licenses beschreven. Na het lezen van de licenses vond ik de MIT license het beste bij mij passen. De MIT License houdt in dat iedereen het project mag gebruiken, zolang ze de ontwikkelaar crediteren en hem of haar niet aansprakelijk stellen voor het gebruik van het project. De MIT License past dus goed bij wat mijn eisen zijn, dus heb ik deze gekozen voor mijn project.
 
 ## Version Control
 Tijdens het project had ik helemaal geen idee dat de commit messages serieus genomen moeten worden. Ik denk dat het mij compleet voorbij is gevolgen tijdens de uitleg in de lessen. Daarom zijn de commit messages die ik nu heb toegepast totaal onserieus. Nu ik dit weet, wil ik het tijdens de team gedeelte van dit project wel serieus gaan nemen. Dus ben ik wezen kijken hoe ik het het beste kan gaan aanpakken voor het team gedeelte.
@@ -33,7 +33,7 @@ Om een goede commit te schrijven zijn er een aantal basisregels die erg handig z
 
 Een commit message hoort kort, maar erg duidelijk te zijn. Dus "verandering in login functie" is een stuk minder duidelijk dan "32 karakter login probleem opgelost". Je hebt er dan gelijk een beter beeld bij van wat er is opgelost. 
 
-Maar wat is dan de beste manier voor mij? Zelf houd ik enorm veel van emoji's, omdat ze leuk zijn, maar ook omdat het best handig is als je iets wilt aangeven. Zelf heb ik een eigen lijstje waarmee ik dingen afvink met emoji's. Dit vind ik best fijn werken. Nu is er toevallig al een "emoji guide" voor commit messages voor Github. Dit heet [Gitmoji](https://gitmoji.dev). Hierin staat welke emoji hoort bij welke commit message. Dit is super handig, want zo snapt iedereen wat je bedoelt met een emoji, en ben je niet de enige die het begrijpt. Dit gaan waarschijnlijk mijn meest gebruikte emojis worden van de Gitmojin guide;
+Maar wat is dan de beste manier voor mij? Zelf houd ik enorm veel van emoji's, omdat ze leuk zijn, maar ook omdat het best handig is als je iets wilt aangeven. Zelf heb ik een eigen lijstje waarmee ik dingen afvink met emoji's. Dit vind ik best fijn werken. Nu is er toevallig al een "emoji guide" voor commit messages voor Github. Dit heet [Gitmoji](https://gitmoji.dev). Hierin staat welke emoji hoort bij welke commit message. Dit is super handig, want zo snapt iedereen wat je bedoelt met een emoji, en ben je niet de enige die het begrijpt. Dit gaan waarschijnlijk mijn meest gebruikte emojis worden van de Gitmoji guide;
 
 * 🔥 code of bestanden verwijderen.
 
@@ -91,9 +91,13 @@ Bronnen:
 
 ## Command Line
 
+
+
 ## Coding standards
 
+
 ## Linters
+
 
 ## Deployment
 Tijdens het maken van de opdracht heb ik alleen maar zitten kijken naar mijn opdracht via localhost:3000, maar het moet uiteindelijk ook online komen. Vanuit de lessen hebben wij twee opties gezien die vaak worden gebruikt. Dit zijn Heroku en Digital Ocean. Zelf had ik niet eerder iets deployed, dus heb ik er niet veel kennis over. In de les is gezegd dat Heroku een stuk makkelijker is om te gebruiken. Aangezien ik niet veel tijd meer had om dit onderzoeken heb ik gelijk gekozen voor Heroku. Vooral omdat het makkelijker schijnt te zijn, en omdat ik niet de beste ben is dit erg fijn voor mij. 
