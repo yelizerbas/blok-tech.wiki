@@ -107,7 +107,8 @@ Een Command line interface is een betere manier van het onderhouden van jouw doc
 |start| Een document openen of een applicatie starten.|
 |install| Hiermee kun je alles installeren.|
 
-bronnen: * https://www.dataquest.io/blog/why-learn-the-command-line/
+bronnen: 
+* https://www.dataquest.io/blog/why-learn-the-command-line/
 * https://devblogs.microsoft.com/scripting/table-of-basic-powershell-commands/
 
 
