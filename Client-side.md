@@ -25,8 +25,9 @@ const crossButton = document.querySelector(`nav ul button`);
 const navElement = document.querySelector(`nav`);
 ```
 
-Ook is er veradering gekomen ik hoe we functies nu opschrijven en koppelen aan een eventlistener. Eerst schreef je de functie en eventlistener apart op, en voeg je ze samen tot een door ze aan elkaar te koppelen. In ES6 hoeft dit niet. Je kunt het samen schrijfen in een geheel.
+Ook is er veradering gekomen in hoe we functies nu opschrijven en koppelen aan een eventlistener. Eerst schreef je de functie en eventlistener apart op, en voeg je ze samen tot een door ze aan elkaar te koppelen. In ES6 hoeft dit niet. Je kunt het samen schrijven in een geheel.
 
+Voorbeeld van een oud stukje code:
 ```
 // ES5
 function onMenu() {
