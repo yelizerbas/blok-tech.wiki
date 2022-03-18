@@ -9,4 +9,43 @@ Bronnen:
 * https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 
 
-## JavaScript concepts
+## JavaScript Concepts
+Code blijft zich ontwikkelen. We zijn inmiddels alweer overgestapt van ES5 naar ES6. Hier komen natuurlijk wat verschillen bij kijken. Het eerste verschil is het aanmaken van variabelen. Eerst deden we dit met var, nu gebruiken we const en let. Ook Gebruikten we eerst " " of ' ', dit is nu veranderd naar ` `.
+
+Voorbeeld van een oud stukje code:
+```
+// ES5
+var menuButton = document.querySelector("nav button");
+var crossButton = document.querySelector("nav ul button");
+var navElement = document.querySelector("nav");
+
+// ES6
+const menuButton = document.querySelector(`nav button`);
+const crossButton = document.querySelector(`nav ul button`);
+const navElement = document.querySelector(`nav`);
+```
+
+Ook is er veradering gekomen ik hoe we functies nu opschrijven en koppelen aan een eventlistener. Eerst schreef je de functie en eventlistener apart op, en voeg je ze samen tot een door ze aan elkaar te koppelen. In ES6 hoeft dit niet. Je kunt het samen schrijfen in een geheel.
+
+```
+// ES5
+function onMenu() {
+  navElement.classList.add("showMenu");
+}
+
+function offMenu() {
+  navElement.classList.remove("showMenu");
+}
+
+menuButton.addEventListener("click", onMenu);
+crossButton.addEventListener("click", offMenu);
+
+// ES6
+  menuButton.addEventListener("click", () => {
+  navElement.classList.add(`showMenu`);
+});
+
+  crossButton.addEventListener("click", () => {
+  navElement.classList.remove(`showMenu`);
+});
+```
