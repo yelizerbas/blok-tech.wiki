@@ -1,4 +1,4 @@
-**Het is niet responsie dus je moet het bekijken door te inspecteren en op een iPhone formaat te doen, het liefst iPhone 12 pro**
+**Het is niet responsie dus je moet het bekijken door te inspecteren en op een iPhone formaat te doen, het liefst iPhone 12 pro :) Als ik tijd had, had ik het ook responsive gemaakt, maar helaas**
 ## Progressive enhancement
 ### Wat is progressive enhancement
 Progressive enhancement is een verbetering in jouw ontwerp die de best mogelijke ervaring aanbiedt aan de gebruikers die de modernste browsers hebben. Het werkt dus niet voor iedereen. Jouw ontwerp en functionaliteiten moeten ook werken voor gebruikers die niet de modernste browsers hebben.
