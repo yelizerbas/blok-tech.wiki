@@ -1,4 +1,4 @@
-**Het is niet responsie dus je moet het bekijken door te inspecteren en op een iphonw formaat te doen, het liefst iphone 12 pro**
+**Het is niet responsie dus je moet het bekijken door te inspecteren en op een iPhone formaat te doen, het liefst iPhone 12 pro**
 ## Progressive enhancement
 ### Wat is progressive enhancement
 Progressive enhancement is een verbetering in jouw ontwerp die de best mogelijke ervaring aanbiedt aan de gebruikers die de modernste browsers hebben. Het werkt dus niet voor iedereen. Jouw ontwerp en functionaliteiten moeten ook werken voor gebruikers die niet de modernste browsers hebben.
@@ -53,3 +53,15 @@ crossButton.addEventListener("click", offMenu);
   navElement.classList.remove(`showMenu`);
 });
 ```
+
+## API
+Om een API toe te passen in mijn applicatie moet ik natuurlijk eerst begrijpen wat het is. API staat voor Application Programming Interface. Een API zorgt ervoor dat twee applicaties tussen elkaar kunnen communiceren. Elke keer wanneer je een app gebruikt, maak je gebruik van een API. De app maakt een connectie met het internet en verzend data naar een server. Deze server haalt die gegevens op en stuurt dit terug naar je app. Denk bijvoorbeeld aan het boeken van een vlucht. Wanneer je online naar vluchten zoekt, zijn er een aantal keuzes die je kan maken. Je kiest de datum, stad, stoel bagage etc. Om je vlucht te boeken moet je toegang hebben tot die informatie uit de database van de luchtvaartmaatschappij. As die informatie wordt uit een een API gehaald en laten zien op jouw scherm.
+
+Een API is dus een set instructies die ervoor zorgt dat softwareprogramma's onderling kunnen communiceren. Met een API is het dus gemakkelijker om een programma te ontwikkelen. Als ontwikkelaars code schrijven, hoeven ze niet vanaf nul te beginnen. Met API’s hoeven developers een stuk minder code schrijven. Het werkt dus een stuk sneller.
+
+Ik vond het best lastig om een API te vinden die ging over sport of voeding die paste bij mijn concept. De API die ik heb gebruikt is: https://icanhazdadjoke.com. Dit is een API die dadjokes gegenereerd. Zo kan ik de gebruikers 'opvrolijken' als je geen leuke gymbuddy hebben kunnen vinden. Zo ziet het er dan uiteindelijk uit:
+
+Bronnen:
+* https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html
+* https://icanhazdadjoke.com.
+* https://codepen.io/FlorinPop17/full/dyyEvVV
