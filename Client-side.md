@@ -62,6 +62,5 @@ Een API is dus een set instructies die ervoor zorgt dat softwareprogramma's onde
 Ik vond het best lastig om een API te vinden die ging over sport of voeding die paste bij mijn concept. De API die ik heb gebruikt is: https://icanhazdadjoke.com. Dit is een API die dadjokes gegenereerd. Zo kan ik de gebruikers 'opvrolijken' als je geen leuke gymbuddy hebben kunnen vinden. Zo ziet het er dan uiteindelijk uit:
 
 Bronnen:
-* https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html
 * https://icanhazdadjoke.com.
 * https://codepen.io/FlorinPop17/full/dyyEvVV
