@@ -61,6 +61,9 @@ Een API is dus een set instructies die ervoor zorgt dat softwareprogramma's onde
 
 Ik vond het best lastig om een API te vinden die ging over sport of voeding die paste bij mijn concept. De API die ik heb gebruikt is: https://icanhazdadjoke.com. Dit is een API die dadjokes gegenereerd. Zo kan ik de gebruikers 'opvrolijken' als je geen leuke gymbuddy hebben kunnen vinden. Zo ziet het er dan uiteindelijk uit:
 
+<img width="1207" alt="Schermafbeelding 2022-04-02 om 22 12 12" src="https://user-images.githubusercontent.com/94406320/161399604-c8510ef1-8495-495d-8bb1-b9e2ac09cd09.png">
+
+
 Bronnen:
 * https://icanhazdadjoke.com.
 * https://codepen.io/FlorinPop17/full/dyyEvVV
